@@ -1,0 +1,128 @@
+{
+  "ItemStates": [
+    {
+        "GUID": "ITEM_01",
+        "IsAcquired": false,
+        "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_02",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_03",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_04",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_05",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_06",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_07",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_08",
+      "IsAcquired": false,
+      "IsUsed": false
+    },
+    {
+      "GUID": "ITEM_09",
+      "IsAcquired": false,
+      "IsUsed": false
+    }
+  ],
+  "ObjectStates": [
+    {
+      "GUID": "PUZZLE_01",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_02",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_03",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_04",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_05",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_06",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_07",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_08",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_09",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_10",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_11",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_12",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_13",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_14",
+      "IsActive": false,
+      "IntState": 0
+    },
+    {
+      "GUID": "PUZZLE_15",
+      "IsActive": false,
+      "IntState": 0
+    }
+  ],
+  "CurrentScene": "LivingRoom",
+  "LastSaveTime": ""
+}
