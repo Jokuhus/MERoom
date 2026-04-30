@@ -7,8 +7,8 @@
 
 ## Preview
 
-<!-- 게임 스크린샷을 여기에 추가 -->
-<!-- ![screenshot](resources/screenshot.png) -->
+<img width="40%" alt="MysteryRoom 4_30_2026 2_31_39 PM" src="https://github.com/user-attachments/assets/fdabad14-8ecd-4169-b922-226ae1a22ec9" />
+<img width="40%" alt="MysteryRoom 4_30_2026 2_34_59 PM" src="https://github.com/user-attachments/assets/f5bfe312-6b24-40e1-812d-082c31f07535" />
 
 ---
 
@@ -97,7 +97,7 @@ Dictionary<GUID, StateData>
 
 ## Gameplay Video
 
-🎬 **플레이 영상**: <!-- [YouTube 링크 추가 예정](https://youtube.com) --> 추가 예정
+🎬 **플레이 영상**: https://youtu.be/IqWNi_LSCuw
 
 ---
 
